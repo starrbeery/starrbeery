@@ -5,7 +5,7 @@
 ![Image](https://64.media.tumblr.com/861309dd661613c6232b77a0f971a53f/3b254a7b86bb4fec-bb/s400x600/7a768991dec34eabcbb83b6a3bc4c3df02763e97.gifv)
 
 <h6 align="center">
- 𓇻@‎ ‎ ‎ 𝗌𝗍𝖺𝗋𝗋𝖻𝖾𝖾𝗋𝗒
+ 🍓@‎ ‎ ‎ 𝗌𝗍𝖺𝗋𝗋𝖻𝖾𝖾𝗋𝗒 . .
 
  <h6 align="center">
  𝗌𝗁𝖾   ‎ ‎  /  ‎ ‎   𝗁𝖾𝗋
