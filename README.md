@@ -8,7 +8,7 @@
  🍓@‎ ‎ ‎ 𝗌𝗍𝖺𝗋𝗋𝖻𝖾𝖾𝗋𝗒 . .
 
  <h6 align="center">
- 𝗌𝗁𝖾   ‎ ‎  /  ‎ ‎   𝗁𝖾𝗋
+ she   ‎ ‎  /  ‎ ‎   her ‎ ‎   bi ‎ ‎  &   ‎ ‎ genderfluid 
 
  <h6 align="center">
 🍏 ⋮  𝖽𝗇𝖼 𝗆𝗒 𝗌𝗄𝗂𝗇𝗌 ! 𝗅𝗂𝗀𝗁𝗍 𝗂𝗇𝗌𝗉𝗈 𝗂𝗌 𝗈𝗄𝖺𝗒 .
