@@ -4,10 +4,12 @@
 
 ![Image](https://64.media.tumblr.com/861309dd661613c6232b77a0f971a53f/3b254a7b86bb4fec-bb/s400x600/7a768991dec34eabcbb83b6a3bc4c3df02763e97.gifv)
 
-<h6 align="center">
- 🍓@  ‎ ‎   𝑠𝑡𝑎𝑟𝑟𝑏𝑒𝑒𝑟𝑦 . .
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/1394835939809034320/1419014454531592223/IMG_4060.gif?">
+ 
+<h6 align="center">
+ 🍓@  ‎ ‎   𝑠𝑡𝑎𝑟𝑟𝑏𝑒𝑒𝑟𝑦 . .
+
  
  <h6 align="center">
  𝑠ℎ𝑒   ‎ ‎  /  ‎ ‎   ℎ𝑒𝑟 ‎ ‎   𝑏𝑖 ‎ ‎  &   ‎ ‎ 𝑔𝑒𝑛𝑑𝑒𝑟𝑓𝑙𝑢𝑖𝑑 
