@@ -25,17 +25,13 @@
 <h6 CA align="center">
 ࣪⠀ ִ‎   ۫   ּ  ֗  ִ  ‎ ‎   ۪ ‎ ‎ ‎  ⠀̥̾͒‎  ‎ ‎  ‎  ‎          🐞 ۫  ‎ .‎  ㅤ҉ ⃘᰷᰷ི‎  𓏶       ‎       ི ۪‎    ִ     ֗ ִ ۫‎    ִ‎ ‎   ‎ ‎    ࣪  
 
-<h6 align="center">
-  ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎ 
 
  <img width="97" height="57" src="https://github.com/user-attachments/assets/acd81166-e389-4e63-b204-89035a128ef3">
 </p>
 
-<h6 align="center">
- 𝖯.𝖲 , 𝗂𝖿 𝗂’𝗆 𝖿𝗈𝗅𝗅𝗈𝗐𝗂𝗇𝗀 𝗒𝗈𝗎… 𝗂 𝗍𝗁𝗂𝗇𝗄 𝗒𝗈𝗎’𝗋𝖾 𝖼𝗈𝗈𝗅 /𝗂 𝗅𝗈𝗏𝖾 𝗒𝗈𝗎𝗋 𝗉𝗍 𝗌𝗄𝗂𝗇 !!!! 🧡 🧡
+
  
-<h6 align="center">
-𓂃  𝗒𝗎𝗆𝖾𝗌𝗁𝗂𝗉𝗉𝗂𝗇𝗀 𝗐/ 𝗈𝖿𝖿𝗂𝖼𝖾𝗋 𝗐𝗂𝗅𝗅𝗂𝖾 𝗀𝗂𝗅𝗅𝗂𝗌 𝖿𝗋𝗈𝗆 𝗍𝗁𝖾 𝗋𝗈𝗈𝗄𝗂𝖾𝗌 !  (1972-1974)  𓏵𓈒
+
 
  <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
