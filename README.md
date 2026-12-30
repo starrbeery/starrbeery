@@ -5,13 +5,13 @@
 ![Image](https://64.media.tumblr.com/861309dd661613c6232b77a0f971a53f/3b254a7b86bb4fec-bb/s400x600/7a768991dec34eabcbb83b6a3bc4c3df02763e97.gifv)
 
 <h6 align="center">
- 🍓@‎ ‎ ‎ 𝗌𝗍𝖺𝗋𝗋𝖻𝖾𝖾𝗋𝗒 . .
+ 🍓@  ‎ ‎   𝑠𝑡𝑎𝑟𝑟𝑏𝑒𝑒𝑟𝑦 . .
 
  <h6 align="center">
- she   ‎ ‎  /  ‎ ‎   her ‎ ‎   bi ‎ ‎  &   ‎ ‎ genderfluid 
+ 𝑠ℎ𝑒   ‎ ‎  /  ‎ ‎   ℎ𝑒𝑟 ‎ ‎   𝑏𝑖 ‎ ‎  &   ‎ ‎ 𝑔𝑒𝑛𝑑𝑒𝑟𝑓𝑙𝑢𝑖𝑑 
 
  <h6 align="center">
-🍏 ⋮  𝖽𝗇𝖼 𝗆𝗒 𝗌𝗄𝗂𝗇𝗌 ! 𝗅𝗂𝗀𝗁𝗍 𝗂𝗇𝗌𝗉𝗈 𝗂𝗌 𝗈𝗄𝖺𝗒 .
+🍏 ⋮  𝑑𝑛𝑐 𝑚𝑦 𝑝𝑡 𝑠𝑘𝑖𝑛𝑠 ! 𝑙𝑖𝑔ℎ𝑡  𝑖𝑛𝑠𝑝𝑜 𝑖𝑠 𝑎𝑙𝑟𝑖𝑔ℎ𝑡 . .
 
   
 <p align="center">
