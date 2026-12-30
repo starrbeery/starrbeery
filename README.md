@@ -26,7 +26,6 @@
 <h6 align="center">
   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎   ִ ‎ ‎ ‎ 
 
-<br><img src="https://github.com/user-attachments/assets/4c74be28-daf8-4bf4-bbf7-24b4b26dfee3">
  <img width="97" height="57" src="https://github.com/user-attachments/assets/acd81166-e389-4e63-b204-89035a128ef3">
 </p>
 
