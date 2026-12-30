@@ -6,7 +6,9 @@
 
 <h6 align="center">
  🍓@  ‎ ‎   𝑠𝑡𝑎𝑟𝑟𝑏𝑒𝑒𝑟𝑦 . .
-
+<p align="center">
+<img src="https://cdn.discordapp.com/attachments/1394835939809034320/1419014454531592223/IMG_4060.gif?">
+ 
  <h6 align="center">
  𝑠ℎ𝑒   ‎ ‎  /  ‎ ‎   ℎ𝑒𝑟 ‎ ‎   𝑏𝑖 ‎ ‎  &   ‎ ‎ 𝑔𝑒𝑛𝑑𝑒𝑟𝑓𝑙𝑢𝑖𝑑 
 
@@ -14,8 +16,7 @@
 🍏 ⋮  𝑑𝑛𝑐 𝑚𝑦 𝑝𝑡 𝑠𝑘𝑖𝑛𝑠 ! 𝑙𝑖𝑔ℎ𝑡  𝑖𝑛𝑠𝑝𝑜 𝑖𝑠 𝑎𝑙𝑟𝑖𝑔ℎ𝑡 . .
 
   
-<p align="center">
-<img src="https://cdn.discordapp.com/attachments/1394835939809034320/1419014454531592223/IMG_4060.gif?">
+
 
 
 
